@@ -78,4 +78,6 @@ The NodeMCU ESP8266 firmware (`arduino-code/smart_kitchen.ino`) handles:
 
 <div align="center">
 
+https://github.com/user-attachments/assets/5d488448-c12c-4385-a85c-229671e794a0
+
 </div>
